@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Siva | Official Legacy</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #0b0b0b;
+    color: white;
+    scroll-behavior: smooth;
+}
+
+/* HERO SECTION - BIKE THEME */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.95)),
+                url('racetrack.jpg') center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 55px;
+    color: #ff2e2e;
+    letter-spacing: 5px;
+    animation: fadeIn 2s ease;
+}
+
+.hero p {
+    font-size: 20px;
+    color: #ccc;
+    animation: fadeIn 3s ease;
+}
+
+/* SECTION */
+section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #ff2e2e;
+    margin-bottom: 40px;
+    font-size: 32px;
+}
+
+/* POSTER */
+.poster {
+    width: 90%;
+    max-width: 800px;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(255,0,0,0.6);
+    transition: 0.4s ease;
+}
+
+.poster:hover {
+    transform: scale(1.05);
+}
+
+/* CARD */
+.card {
+    max-width: 700px;
+    margin: auto;
+    background: #1a1a1a;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255,0,0,0.3);
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 30px;
+    background: red;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ff4d4d;
+}
+
+/* FOOTER */
+footer {
+    padding: 30px;
+    background: black;
+    color: #777;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px);}
+    to { opacity: 1; transform: translateY(0);}
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 35px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- BIKE ENGINE SOUND -->
+<audio autoplay loop>
+    <source src="https://www.soundjay.com/transportation/motorcycle-start-1.mp3" type="audio/mpeg">
+</audio>
+
+<div class="hero">
+    <h1>SIVA</h1>
+    <p>300+ km/h | Courage. Discipline. Legacy.</p>
+    <a href="#bio" class="btn">Enter Journey</a>
+</div>
+
+<section id="bio">
+    <h2>Rider Biography</h2>
+    <div class="card">
+        <p>
+            From roadside struggles to professional superbike racing,
+            from empty pockets to roaring crowds —
+            the journey was never about speed alone.
+            It was about proving that discipline beats destiny.
+        </p>
+    </div>
+</section>
+
+<section id="gratitude">
+    <h2>Final Lap – Gratitude</h2>
+    <img src="gratitude.jpg" alt="Gratitude Poster" class="poster">
+</section>
+
+<section id="achievements">
+    <h2>Career Achievements</h2>
+    <img src="achievements.jpg" alt="Achievements Poster" class="poster">
+</section>
+
+<section id="announcement">
+    <h2>A New Chapter</h2>
+    <div class="card">
+        <p>
+            I mastered speed… but I chose peace.  
+            The greatest victory wasn’t on the track —  
+            it was finding someone worth slowing down for.
+        </p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Siva | The Engine May Go Silent, But The Legacy Roars.
+</footer>
+
+</body>
+</html>
